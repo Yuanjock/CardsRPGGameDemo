@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f71df04fd54fad949bc10884a6a99403, type: 3}
+  m_Name: 10001
+  m_EditorClassIdentifier: 
+  BuffIcon: {fileID: 21300000, guid: 9edffa2daaa349b458760d1300408535, type: 3}
+  BuffID: 10001
+  BuffName: "\u71C3\u70E7"
+  maxStackingNum: 5
+  buffDurationTimeMS: 0
+  buffDurationRound: 1
+  buffTriggleIntervalMS: 0
+  buffTriggleProbability: 100
+  buffType: 0
+  buffState: 5
+  buffTriggleType: 3
+  buffDamageType: 3
+  damgePrecentage: 30
+  buffAudio: {fileID: 0}
+  buffEffect: Buff_Ranshao
+  buffDes: 

@@ -1,0 +1,6 @@
+syntax = "proto3";
+message BattleResultResponse
+{
+	int32 BattleID = 1;
+	bool IsWin = 2;
+}

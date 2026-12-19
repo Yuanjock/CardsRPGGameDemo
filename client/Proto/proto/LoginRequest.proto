@@ -1,0 +1,6 @@
+syntax = "proto3";
+message LoginRequest
+{
+	int32 requsetcode = 1;
+	int32 resultcode = 2;
+}

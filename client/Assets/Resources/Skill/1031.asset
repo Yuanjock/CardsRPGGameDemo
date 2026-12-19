@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3ac49248c47005a478c6745b606cad7d, type: 3}
+  m_Name: 1031
+  m_EditorClassIdentifier: 
+  skillIcon: {fileID: 0}
+  skillID: 1031
+  skillName: "\u795E\u5723\u4E4B\u529B"
+  needRageValue: 100
+  skillShakeBeforeTimems: 800
+  skillDurationTimems: 600
+  skillShakeAfterTimems: 800
+  skillType: 3
+  targetType: 1
+  skillAttcakType: 1
+  damageType: 0
+  damagePrecent: 0
+  buttle: 
+  skillAnim: Attack
+  audioClip: {fileID: 0}
+  skillEffect: Effect_banma_Skill
+  skillHitEffect: 
+  addBuffs: 1227000013270000
+  skillDes: "\u4E3A\u961F\u53CB\u589E\u52A0\u62A4\u76FE\uFF0C\u5E76\u589E\u52A0\u653B\u51FB\u529B50%\u7684\u4F24\u5BB3"

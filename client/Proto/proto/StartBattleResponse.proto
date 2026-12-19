@@ -1,0 +1,9 @@
+syntax = "proto3";
+import "HeroDataPB.proto";
+message StartBattleRespones
+{
+	repeated HeroDataPB SelfHeroList = 1;
+	repeated HeroDataPB enemyHeroList = 2;
+	int32 BattleID = 3;
+	int32 BattleSeed = 4;
+}

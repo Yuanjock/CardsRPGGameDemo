@@ -1,0 +1,7 @@
+syntax = "proto3";
+
+message StartBattleRequest
+{
+	repeated int32 SelfHeroIDList = 1;
+	repeated int32 seatID = 2;
+}

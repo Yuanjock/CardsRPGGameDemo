@@ -1,0 +1,57 @@
+# ============================================================
+# .NET 服务器工程 .gitignore
+# 说明：
+#   - bin / obj 是编译产物，不要提交；
+#   - CardsRPGGameServer.csproj 是工程文件，必须提交；
+#   - LogicLayer/Config 下的 json 是配置，必须提交；
+#   - NetMoudel/Msg 下的 protobuf 生成代码需要提交。
+# ============================================================
+
+# ---------- 编译产物 ----------
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Bb]uild/
+bld/
+[Oo]ut/
+
+# ---------- IDE / 编辑器缓存 ----------
+.vs/
+.idea/
+.vscode/
+.consulo/
+*.suo
+*.user
+*.userprefs
+*.csproj.user
+*.DotSettings.user
+
+# ---------- NuGet / 包 ----------
+*.nupkg
+*.snupkg
+packages/
+
+# ---------- 测试结果 ----------
+[Tt]est[Rr]esults/
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+
+# ---------- 日志 / 临时文件 ----------
+*.log
+*.tmp
+*.cache
+*.bak
+*.orig
+*.rej
+*.swp
+*~
+
+# ---------- 系统文件 ----------
+.DS_Store
+Thumbs.db
+desktop.ini

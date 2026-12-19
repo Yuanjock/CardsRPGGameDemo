@@ -1,0 +1,16 @@
+syntax = "proto3";
+message HeroDataPB
+{
+	int32 SeatID = 1;
+	string name = 2;
+	int32 type = 3;
+	repeated int32 SkillIDArr = 4;
+	int32 hp = 5;
+	int32 atk = 6;
+	int32 def = 7;
+	int32 agl = 8;
+	int32 atkRannge = 9;
+	int32 takeDamageRange = 10;
+	int32 maxRage = 11;
+	int32 id = 12;
+}
